@@ -3,6 +3,8 @@ In the first couple weeks of joining the lab, there is a number of logistical st
 
 # Everyone
 
+* Slack channel
+* XXX
 
 # For those in person
 
