@@ -3,6 +3,7 @@ In the first couple weeks of joining the lab, there is a number of logistical st
 
 # Everyone
 
+* Read through the lab onboarding guide and this wiki (looks like you are off to a good start!)
 * Slack channel
 * XXX
 
