@@ -9,5 +9,6 @@ This wiki is still being formed. It will receive more attention in the Fall of 2
 * [Home](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki)
 * [Starting in the lab](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Starting-in-the-lab)
 * [Basic Markdown editing](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Basic-editing)
+* [Adding a new lab wiki page](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Adding-a-new-lab-wiki-page)
 * [Sharing lab news and publications](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Sharing-lab-news-and-publications)
 * [Scuba diving and boat courses](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Scuba-diving-and-boat-courses)
