@@ -1,1 +1,2 @@
-Details here
+The lab wiki will change frequently to represent new university policies or changes within the lab. In order to be efficient and build off the knowledge of others, it is key to capture important lab information within this wiki. Each time you come across some new hurdle in the lab (e.g., how to register for classes, how to set up direct deposit, etc.), it is useful to write a short lab wiki page about your experience. This will help others that come after you.
+
