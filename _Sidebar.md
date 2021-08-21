@@ -4,3 +4,4 @@
 * [Adding a new lab wiki page](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Adding-a-new-lab-wiki-page)
 * [Sharing lab news and publications](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Sharing-lab-news-and-publications)
 * [Scuba diving and boat courses](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Scuba-diving-and-boat-courses)
+* [Undergrads in the lab](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Undergrads-in-the-lab)
