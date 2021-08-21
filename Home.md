@@ -3,3 +3,9 @@ Welcome to the lab-onboarding wiki! This wiki supplements the `lab onboarding gu
 The first step in joining the lab is to read the [qmel lab onboarding doc](https://github.com/QuantMarineEcoLab/lab-onboarding) and head to the [lab wiki `getting start` page](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Starting-in-the-lab).
 
 This wiki is still being formed. It will receive more attention in the Fall of 2021.
+
+* [Home](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki)
+* [Starting in the lab](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Starting-in-the-lab)
+* [Basic Markdown editing](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Basic-editing)
+* [Sharing lab news and publications](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Sharing-lab-news-and-publications)
+* [Scuba diving and boat courses](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Scuba-diving-and-boat-courses)
