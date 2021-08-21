@@ -1,1 +1,3 @@
-details
+Undergraduate students play a key role in the QMEL. Undergraduates can be involved through independent projects or as assistants on lab projects. The lab is strongly dedicated to diversity and inclusion in the sciences. Unpaid research experiences are only available to those with the means to not have to work. Thus, we do now believe in unpaid internships or research experiences. Although there are exceptions to everything, undergraduates in the lab should either be paid or be receiving course credit, such as BIOL 795 or 799. 
+
+It is common for undergraduates to be mentored directly by a graduate student and Easton. If you are a graduate student or postdoc interested in bringing on an undergraduate, speak with Easton to see what options might be available. 
