@@ -5,7 +5,7 @@ In the first couple weeks of joining the lab, it is easy to fill overwhelmed. Yo
 
 * Read through the [`lab onboarding guide`](https://github.com/QuantMarineEcoLab/lab-onboarding) and this wiki (looks like you are off to a good start!)
 * Slack group: Ask Easton to be added to the [team Slack group](https://github.com/QuantMarineEcoLab/lab-onboarding). This is where a lot of lab communication happens.  
-* Shared folders: IN PROGRESS
+* Shared folders: We collaborate and share folders using our Lab Google Drive. Ask Easton or a member of the lab to share the drive with you so you can stay updated on the work we do.
 * Create a [Github account](https://github.com/) and follow [these directions to add your profile](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/wiki/Building-a-profile-page) to the lab website. Please reach out to Easton or more senior lab members if you have trouble with this. These steps can be confusing if you have never used Github before. 
 * If you are into social media, follow the lab on [Twitter](https://twitter.com/QuantMarineEco) and [Instagram](https://www.instagram.com/quantmarineecolab/). These are still in development.
 
