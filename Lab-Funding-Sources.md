@@ -1,4 +1,6 @@
-## UNH Research and Large Center Development Office [webpage and guide to finding funding](https://www.unh.edu/research/find-funding/find-funding/targeted-or-limited-programs/resources-graduate-students-seeking-funding)
+## [Resources for Graduate Students Seeking Funding](https://www.unh.edu/research/find-funding/find-funding/targeted-or-limited-programs/resources-graduate-students-seeking-funding) | Research and Large center Development office
+303 Thompson Hall, 105 Main St. Durham, NH 03824. Phone: (603) 862-2410   rlcd.info@unh.edu
+
 ## [UNH Funding Database](https://www.unh.edu/research/resources/all?combine&resource_type=All&field_resource_category_tid=156&field_resource_topic_tid=All)
 ## [UNH Graduate Student Funding Resouces](https://www.unh.edu/research/find-funding/find-funding/targeted-or-limited-programs/resources-graduate-students-seeking-funding)
 ## [UNH Resources for Post-Doc Fellows](https://www.unh.edu/research/resources-post-docs)
