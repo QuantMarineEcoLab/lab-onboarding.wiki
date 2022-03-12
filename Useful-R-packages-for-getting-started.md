@@ -1,3 +1,8 @@
+# R Markdown
+[Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
+[R Markdown Cookbook](https://bookdown.org/yihui/rmarkdown-cookbook/)
+[LaTeX Journal Article Templates for R Markdown](https://github.com/rstudio/rticles)
+
 # Genetics
 ## Adegenet package
 [R Documentation](http://adegenet.r-forge.r-project.org/files/tutorial.pdf) and [Tutorials]( https://github.com/thibautjombart/adegenet/wiki/Tutorials)
