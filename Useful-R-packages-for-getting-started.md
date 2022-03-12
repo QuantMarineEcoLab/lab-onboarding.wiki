@@ -1,6 +1,8 @@
 # R Markdown
 [Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
+
 [R Markdown Cookbook](https://bookdown.org/yihui/rmarkdown-cookbook/)
+
 [LaTeX Journal Article Templates for R Markdown](https://github.com/rstudio/rticles)
 
 # Genetics
