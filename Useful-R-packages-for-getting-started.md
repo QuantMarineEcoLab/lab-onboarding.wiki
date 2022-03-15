@@ -1,5 +1,5 @@
 # R Markdown
-[Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
+[Definitive Guide](https://bookdown.org/yihui/rmarkdown/) and the [Open Source Reference Manual](https://www.markdownguide.org/)
 
 [R Markdown Cookbook](https://bookdown.org/yihui/rmarkdown-cookbook/)
 
