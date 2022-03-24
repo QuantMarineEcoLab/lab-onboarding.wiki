@@ -13,6 +13,9 @@
 
 [Lectures](http://adegenet.r-forge.r-project.org/documentation.html) and [practicals]( http://evomics.org/learning/population-and-speciation-genomics/2016-population-and-speciation-genomics/r-and-adegenet-exercise/)
 
-[How to input data](https://stackoverflow.com/questions/44415616/how-to-add-strata-information-to-a-genind) 
+[How to input data](https://stackoverflow.com/questions/44415616/how-to-add-strata-information-to-a-genind)
+
+# [Advanced R book](https://adv-r.hadley.nz/index.html)
+ 
  
 [An example](http://www.imsbio.co.jp/RGM/R_rdfile?f=adegenet/man/nancycats.Rd&d=R_CC)
