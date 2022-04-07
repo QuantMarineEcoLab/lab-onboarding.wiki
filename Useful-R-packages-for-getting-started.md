@@ -5,6 +5,8 @@
 
 [LaTeX Journal Article Templates for R Markdown](https://github.com/rstudio/rticles)
 
+# [Advanced R book](https://adv-r.hadley.nz/index.html)
+
 # Genetics
 ## Adegenet package
 [R Documentation](http://adegenet.r-forge.r-project.org/files/tutorial.pdf) and [Tutorials]( https://github.com/thibautjombart/adegenet/wiki/Tutorials)
@@ -17,5 +19,5 @@
  
 [An example](http://www.imsbio.co.jp/RGM/R_rdfile?f=adegenet/man/nancycats.Rd&d=R_CC)
 
-# [Advanced R book](https://adv-r.hadley.nz/index.html)
+
  
