@@ -1,4 +1,4 @@
-A few things that can happen (details to be added):
+This planning should happen 2-3 weeks before publication online of an article or preprint. Most journals will let you adjust or even choose the release date of your paper.
 
 * Sharing on social media (Twitter, Instagram, etc.)
 * Blog post on lab website
