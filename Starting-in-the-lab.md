@@ -14,5 +14,11 @@ In the first couple weeks of joining the lab, it is easy to fill overwhelmed. Yo
 * Lisa Buchalski (lisa.buchalski@unh.edu) is one of the most important people in the biology department at UNH. I refer to her as the "fixer" as she can solve just about any problem you throw at her in terms of university policies. She will have a number of onboarding items for you to complete, such as getting key and building access. 
 * Getting office furniture: The offices already have some lab furniture. If there is something that would help make you more comfortable or productive (e.g., a new chair, a bookcase), there are often extra around in the department. Chat with Easton about it and he will see what is possible.
 * Monitors and computers: Everyone in the lab will have access to monitors and computers. Most people use a personal laptop and then connect to a larger monitor when at work. There will certainly be extra monitors available for you to use. Reach out to Easton for details. Computers are harder to come by, but this may also be something that Easton can provide. 
-* 
 
+
+# Undergraduates (within first semester)
+
+* Take one approved scientific ethics workshop
+* Create Individual Mentoring Plan with graduate student mentor and Easton
+* Conduct a literature review of X papers
+* Complete an introduction to R programming tutorial or class
