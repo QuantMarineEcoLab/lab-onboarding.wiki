@@ -2,7 +2,7 @@ Welcome to the lab-onboarding wiki! This wiki supplements the `lab onboarding gu
 
 The first step in joining the lab is to read the [qmel lab onboarding doc](https://github.com/QuantMarineEcoLab/lab-onboarding) and head to the [lab wiki `getting start` page](https://github.com/QuantMarineEcoLab/lab-onboarding/wiki/Starting-in-the-lab).
 
-This wiki is still being formed. It will receive more attention in the Fall of 2021.
+This wiki is still being formed. It will receive more attention in the Spring 2023.
 
 # Table of Contents
 
