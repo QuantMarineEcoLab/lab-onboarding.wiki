@@ -13,6 +13,10 @@
 * [UNH Fellowships Information](https://gradschool.unh.edu/research/fellowships-awards) on the Dissertation Year Fellowship, Summer Teaching Assistant Fellowship, and Graduate Awards
 *[COLSA-wide grad opportunities](https://gradschool.unh.edu/research/fellowships-awards) Including: Dickie Family Scholarship, Frizzell Fund, and New Hampshire Federation of Garden Clubs Scholarship. Applications open in February. Scholarship timeline on webpage Note: Farrington Fund is specific to NREN students.
 
+# Specific Fellowships
+* [Hertz](https://www.hertzfoundation.org/the-fellowship/eligibility-benefits/)
+* [SeekCommons](https://seekcommons.org/fellowship-application.html)
+
 # Conference and Travel Funding
 * **SMSOE Travel and Education Support Program**
 This program is intended to provide partial travel support to present the results of marine science and ocean engineering research at regional, national, and international meetings. Support is available to all School faculty, graduate students, and staff with a strong preference given to graduate students. This program also provides educational support. These requests are treated similarly to travel requests. Application should be submitted at least 30 days prior to travel. For information about available funding, limitations, and application instructions, [click here](https://marine.unh.edu/opportunities/travel-education-funding).
