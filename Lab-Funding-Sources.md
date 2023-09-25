@@ -16,6 +16,7 @@
 # Specific Fellowships
 * [Hertz](https://www.hertzfoundation.org/the-fellowship/eligibility-benefits/)
 * [SeekCommons](https://seekcommons.org/fellowship-application.html)
+* [Gillam fellows](https://www.hhmi.org/science-education/programs/gilliam-fellows-program?_hsmi=274178937&_hsenc=p2ANqtz-9cydLIrerOFJozPpOTo_IxNkHkLuUbyMuyJTQKEa6VVLjxBme4cvAyVA5aT92rFTgpv0mwd9NQtEnMs4WrlE6PoG_mww#Eligibility)
 
 # Conference and Travel Funding
 * **SMSOE Travel and Education Support Program**
