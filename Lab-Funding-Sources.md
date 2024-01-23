@@ -17,6 +17,7 @@
 * [Hertz](https://www.hertzfoundation.org/the-fellowship/eligibility-benefits/)
 * [SeekCommons](https://seekcommons.org/fellowship-application.html)
 * [Gillam fellows](https://www.hhmi.org/science-education/programs/gilliam-fellows-program?_hsmi=274178937&_hsenc=p2ANqtz-9cydLIrerOFJozPpOTo_IxNkHkLuUbyMuyJTQKEa6VVLjxBme4cvAyVA5aT92rFTgpv0mwd9NQtEnMs4WrlE6PoG_mww#Eligibility)
+* [SeekCommons]([https://seekcommons.org/fellowship-application.html](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fseekcommons.org%2Ffellowship-application.html&data=05%7C01%7CEaston.White%40unh.edu%7Ce62fd5758c3349aeb31f08dbb915df8b%7Cd6241893512d46dc8d2bbe47e25f5666%7C0%7C0%7C638307275808973353%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=4TmCbfEv95PByu4520a5L%2B6p%2F2IxYk52yIzF51%2FS2z0%3D&reserved=0))
 
 # Conference and Travel Funding
 * **SMSOE Travel and Education Support Program**
